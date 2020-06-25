@@ -8,6 +8,12 @@
 |Moore
 |Lovelace
 
+| BOM
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2Fmaster&subject=master["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/master/"]
+| 
+| 
+| 
+
 | Build
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2Fmaster&subject=master["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/master/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F2.3.x&subject=2.3.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/2.3.x/"]
