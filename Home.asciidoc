@@ -7,7 +7,7 @@
 |2020.0 (Ockham)
 |Neumann
 |Moore
-|Lovelace
+|Lovelace (EOL)
 
 | BOM
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2Fmaster&subject=master["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/master/"]
