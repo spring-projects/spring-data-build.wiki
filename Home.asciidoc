@@ -3,7 +3,7 @@
 [cols=6,options="header"]
 |===
 |Project
-|2020.1 (Pascal)
+|2021.0 (Pascal)
 |2020.0 (Ockham)
 |Neumann
 |Moore
