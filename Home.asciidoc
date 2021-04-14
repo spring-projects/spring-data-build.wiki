@@ -4,10 +4,10 @@
 |===
 |Project
 |2021.1
-|2021.0 (Pascal)
-|2020.0 (Ockham)
-|Neumann
-|Moore
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.0-(Pascal)[2021.0 (Pascal)]
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-(2020.0.0)[2020.0 (Ockham)]
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann]
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore[Moore (OSS EOL)]
 
 | BOM
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2Fmaster&subject=master["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/master/"]
