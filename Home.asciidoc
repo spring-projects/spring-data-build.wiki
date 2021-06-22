@@ -6,7 +6,7 @@
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.1-(Q)[2021.1]
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.0-(Pascal)[2021.0 (Pascal)]
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-(2020.0.0)[2020.0 (Ockham)]
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann]
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Neumann[Neumann (OSS EOL)]
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Moore[Moore (OSS EOL)]
 
 | BOM
