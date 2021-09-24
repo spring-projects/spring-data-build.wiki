@@ -1,4 +1,4 @@
-= Build Status
+= Project Overview
 
 [cols=6,options="header"]
 |===
