@@ -1,1 +1,1 @@
-[Project Overview](/)
+[Project Overview](https://github.com/spring-projects/spring-data-build/wiki)
