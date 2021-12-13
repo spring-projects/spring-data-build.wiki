@@ -3,8 +3,8 @@
 [cols=6,options="header"]
 |===
 |Project
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2022.0-(Turing)[2022.0 (Turing)]
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.2-%28Raj%29-Release-Notes[2021.2 (Raj)]
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2022.0-(Turing)-Release-Notes-(Preview)[2022.0 (Turing)]
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.2-%28Raj%29-Release-Notes-(Preview)[2021.2 (Raj)]
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.1-%28Q%29-Release-Notes[2021.1 (Q)]
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.0-(Pascal)[2021.0 (Pascal)]
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-(2020.0.0)[2020.0 (Ockham, OSS EOL)]
