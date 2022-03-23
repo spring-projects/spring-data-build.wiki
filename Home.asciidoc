@@ -18,7 +18,7 @@
 
 | Build
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/main/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F3.0.x&subject=3.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/3.0.x/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F2.7.x&subject=2.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/2.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F2.6.x&subject=2.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/2.6.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F2.5.x&subject=2.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/2.5.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F2.4.x&subject=2.4.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/2.4.x/"]
