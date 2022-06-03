@@ -9,7 +9,7 @@
 (Boot 2.7)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.1-%28Q%29-Release-Notes[2021.1 (Q)] +
 (Boot 2.6)
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.0-(Pascal)[2021.0 (Pascal)] +
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.0-(Pascal)[2021.0 (Pascal, OSS EOL)] +
 (Boot 2.5)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-Ockham-(2020.0.0)[2020.0 (Ockham, OSS EOL)] +
 (Boot 2.4)
