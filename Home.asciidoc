@@ -3,9 +3,9 @@
 [cols=6,options="header"]
 |===
 |Project
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2022.0-(Turing)-Release-Notes-(Preview)[2022.0 (Turing)] +
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2022.0-(Turing)-Release-Notes[2022.0 (Turing)] +
 (Boot 3.0)
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.2-%28Raj%29-Release-Notes-(Preview)[2021.2 (Raj)] +
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.2-%28Raj%29-Release-Notes[2021.2 (Raj)] +
 (Boot 2.7)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2021.1-(Q)-Release-Notes[2021.1 (Q)] +
 (Boot 2.6)
