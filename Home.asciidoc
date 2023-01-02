@@ -3,7 +3,7 @@
 [cols=6,options="header"]
 |===
 |Project
-|2022.1 +
+|2023.0 +
 (Boot 3.1)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2022.0-(Turing)-Release-Notes[2022.0 (Turing)] +
 (Boot 3.0)
