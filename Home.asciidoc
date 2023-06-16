@@ -3,7 +3,7 @@
 [cols=7,options="header"]
 |===
 |Project
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2023.1-(V)-Release-Notes[2023.1 (V)] +
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2023.1-(Vaughan)-Release-Notes[2023.1 (Vaughan)] +
 (Boot 3.2)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2023.0-(Ullman)-Release-Notes[2023.0 (Ullman)] +
 (Boot 3.1)
