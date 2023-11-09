@@ -3,6 +3,8 @@
 [cols=7,options="header"]
 |===
 |Project
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2024.0-Release-Notes[2024.0] +
+(Boot 3.3)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2023.1-(Vaughan)-Release-Notes[2023.1 (Vaughan)] +
 (Boot 3.2)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2023.0-(Ullman)-Release-Notes[2023.0 (Ullman)] +
@@ -13,143 +15,141 @@
 (Boot 2.7)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2021.1-(Q)-Release-Notes[2021.1 (Q), OSS EOL] +
 (Boot 2.6)
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Release-Train-2021.0-(Pascal)[2021.0 (Pascal, OSS EOL)] +
-(Boot 2.5)
 
 | https://github.com/spring-projects/spring-data-bom[BOM]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2F2023.1.x&subject=2023.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/2023.1.x"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2F2023.0.x&subject=2023.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/2023.0.x"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2F2022.0.x&subject=2022.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/2022.0.x"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2F2021.2.x&subject=2021.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/2021.2.x"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2F2021.1.x&subject=2021.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/2021.1.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-bom%2F2021.0.x&subject=2021.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-bom/job/2021.0.x/"]
 
 | https://github.com/spring-projects/spring-data-build[Build]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F3.2.x&subject=3.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/3.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F3.1.x&subject=3.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/3.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F3.0.x&subject=3.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/3.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F2.7.x&subject=2.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/2.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F2.6.x&subject=2.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/2.6.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-build%2F2.5.x&subject=2.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-build/job/2.5.x/"]
 
 | https://github.com/spring-projects/spring-data-cassandra[Cassandra]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-cassandra%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-cassandra/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-cassandra%2F4.2.x&subject=4.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-cassandra/job/4.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-cassandra%2F4.1.x&subject=4.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-cassandra/job/4.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-cassandra%2F4.0.x&subject=4.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-cassandra/job/4.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-cassandra%2F3.4.x&subject=3.4.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-cassandra/job/3.4.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-cassandra%2F3.3.x&subject=3.3.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-cassandra/job/3.3.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-cassandra%2F3.2.x&subject=3.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-cassandra/job/3.2.x/"]
 
 | https://github.com/spring-projects/spring-data-commons[Commons]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-commons%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-commons/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-commons%2F3.2.x&subject=3.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-commons/job/3.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-commons%2F3.1.x&subject=3.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-commons/job/3.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-commons%2F3.0.x&subject=3.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-commons/job/3.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-commons%2F2.7.x&subject=2.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-commons/job/2.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-commons%2F2.6.x&subject=2.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-commons/job/2.6.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-commons%2F2.5.x&subject=2.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-commons/job/2.5.x/"]
 
 | https://github.com/spring-projects/spring-data-couchbase[Couchbase]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-couchbase%2Fmain&subject=main["Spring Data Couchbase", link="https://jenkins.spring.io/view/SpringData/job/spring-data-couchbase/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-couchbase%2F5.2.x&subject=5.2.x["Spring Data Couchbase", link="https://jenkins.spring.io/view/SpringData/job/spring-data-couchbase/job/5.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-couchbase%2F5.1.x&subject=5.1.x["Spring Data Couchbase", link="https://jenkins.spring.io/view/SpringData/job/spring-data-couchbase/job/5.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-couchbase%2F5.0.x&subject=5.0.x["Spring Data Couchbase", link="https://jenkins.spring.io/view/SpringData/job/spring-data-couchbase/job/5.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-couchbase%2F4.4.x&subject=4.4.x["Spring Data Couchbase", link="https://jenkins.spring.io/view/SpringData/job/spring-data-couchbase/job/4.4.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-couchbase%2F4.3.x&subject=4.3.x["Spring Data Couchbase", link="https://jenkins.spring.io/view/SpringData/job/spring-data-couchbase/job/4.3.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-couchbase%2F4.2.x&subject=4.2.x["Spring Data Couchbase", link="https://jenkins.spring.io/view/SpringData/job/spring-data-couchbase/job/4.2.x/"]
 
 | https://github.com/spring-projects/spring-data-elasticsearch[Elasticsearch]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-elasticsearch%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-elasticsearch/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-elasticsearch%2F5.2.x&subject=5.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-elasticsearch/job/5.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-elasticsearch%2F5.1.x&subject=5.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-elasticsearch/job/5.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-elasticsearch%2F5.0.x&subject=5.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-elasticsearch/job/5.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-elasticsearch%2F4.4.x&subject=4.4.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-elasticsearch/job/4.4.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-elasticsearch%2F4.3.x&subject=4.3.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-elasticsearch/job/4.3.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-elasticsearch%2F4.2.x&subject=4.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-elasticsearch/job/4.2.x/"]
 
 | https://github.com/spring-projects/spring-data-envers[Envers]
 | (part of JPA)
 | (part of JPA)
 | (part of JPA)
+| (part of JPA)
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-envers%2F2.7.x&subject=2.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-envers/job/2.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-envers%2F2.6.x&subject=2.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-envers/job/2.6.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-envers%2F2.5.x&subject=2.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-envers/job/2.5.x/"]
 
 | https://github.com/spring-projects/spring-data-geode[Geode]
 | 
 | 
 | 
+| 
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-geode%2F2.7.x&subject=2.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-geode/job/2.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-geode%2F2.6.x&subject=2.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-geode/job/2.6.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-geode%2F2.5.x&subject=2.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-geode/job/2.5.x/"]
 
 | https://github.com/spring-projects/spring-data-relational[Relational]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jdbc%2Fmain&subject=main["Spring Data JDBC", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jdbc/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jdbc%2F3.2.x&subject=3.2.x["Spring Data JDBC", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jdbc/job/3.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jdbc%2F3.1.x&subject=3.1.x["Spring Data JDBC", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jdbc/job/3.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jdbc%2F3.0.x&subject=3.0.x["Spring Data JDBC", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jdbc/job/3.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jdbc%2F2.4.x&subject=2.4.x["Spring Data JDBC", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jdbc/job/2.4.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jdbc%2F2.3.x&subject=2.3.x["Spring Data JDBC", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jdbc/job/2.3.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jdbc%2F2.2.x&subject=2.2.x["Spring Data JDBC", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jdbc/job/2.2.x/"]
 
 | https://github.com/spring-projects/spring-data-jpa[JPA]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jpa%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jpa/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jpa%2F3.2.x&subject=3.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jpa/job/3.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jpa%2F3.1.x&subject=3.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jpa/job/3.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jpa%2F3.0.x&subject=3.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jpa/job/3.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jpa%2F2.7.x&subject=2.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jpa/job/2.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jpa%2F2.6.x&subject=2.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jpa/job/2.6.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-jpa%2F2.5.x&subject=2.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-jpa/job/2.5.x/"]
 
 | https://github.com/spring-projects/spring-data-keyvalue[KeyValue]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-keyvalue%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-keyvalue/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-keyvalue%2F3.2.x&subject=3.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-keyvalue/job/3.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-keyvalue%2F3.1.x&subject=3.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-keyvalue/job/3.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-keyvalue%2F3.0.x&subject=3.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-keyvalue/job/3.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-keyvalue%2F2.7.x&subject=2.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-keyvalue/job/2.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-keyvalue%2F2.6.x&subject=2.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-keyvalue/job/2.6.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-keyvalue%2F2.5.x&subject=2.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-keyvalue/job/2.5.x/"]
 
 | https://github.com/spring-projects/spring-data-ldap[LDAP]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-ldap%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-ldap/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-ldap%2F3.2.x&subject=3.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-ldap/job/3.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-ldap%2F3.1.x&subject=3.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-ldap/job/3.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-ldap%2F3.0.x&subject=3.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-ldap/job/3.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-ldap%2F2.7.x&subject=2.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-ldap/job/2.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-ldap%2F2.6.x&subject=2.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-ldap/job/2.6.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-ldap%2F2.5.x&subject=2.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-ldap/job/2.5.x/"]
 
 | https://github.com/spring-projects/spring-data-mongodb[MongoDB]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-mongodb%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-mongodb/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-mongodb%2F4.2.x&subject=4.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-mongodb/job/4.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-mongodb%2F4.1.x&subject=4.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-mongodb/job/4.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-mongodb%2F4.0.x&subject=4.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-mongodb/job/4.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-mongodb%2F3.4.x&subject=3.4.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-mongodb/job/3.4.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-mongodb%2F3.3.x&subject=3.3.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-mongodb/job/3.3.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-mongodb%2F3.2.x&subject=3.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-mongodb/job/3.2.x/"]
 
 | https://github.com/spring-projects/spring-data-neo4j[Neo4j]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2F7.2.x&subject=7.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/7.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2F7.1.x&subject=7.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/7.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2F7.0.x&subject=7.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/7.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2F6.3.x&subject=6.3.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/6.3.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2F6.2.x&subject=6.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/6.2.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2F6.1.x&subject=6.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/6.1.x/"]
 
 | https://github.com/spring-projects/spring-data-r2dbc[R2DBC]
 | (part of Relational)
 | (part of Relational)
 | (part of Relational)
+| (part of Relational)
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-r2dbc%2F1.5.x&subject=1.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-r2dbc/job/1.5.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-r2dbc%2F1.4.x&subject=1.4.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-r2dbc/job/1.4.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-r2dbc%2F1.3.x&subject=1.3.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-r2dbc/job/1.3.x/"]
 
 | https://github.com/spring-projects/spring-data-redis[Redis]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-redis%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-redis/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-redis%2F3.2.x&subject=3.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-redis/job/3.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-redis%2F3.1.x&subject=3.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-redis/job/3.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-redis%2F3.0.x&subject=3.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-redis/job/3.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-redis%2F2.7.x&subject=2.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-redis/job/2.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-redis%2F2.6.x&subject=2.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-redis/job/2.6.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-redis%2F2.5.x&subject=2.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-redis/job/2.5.x/"]
 
 | https://github.com/spring-projects/spring-data-rest[REST]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-rest%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-rest/job/main/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-rest%2F4.2.x&subject=4.2.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-rest/job/4.2.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-rest%2F4.1.x&subject=4.1.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-rest/job/4.1.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-rest%2F4.0.x&subject=4.0.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-rest/job/4.0.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-rest%2F3.7.x&subject=3.7.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-rest/job/3.7.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-rest%2F3.6.x&subject=3.6.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-rest/job/3.6.x/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-rest%2F3.5.x&subject=3.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-rest/job/3.5.x/"]
 
 |===
