@@ -9,11 +9,11 @@
 (Boot 3.2)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2023.0-(Ullman)-Release-Notes[2023.0 (Ullman)] +
 (Boot 3.1)
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2022.0-(Turing)-Release-Notes[2022.0 (Turing)] +
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2022.0-(Turing)-Release-Notes[2022.0 (Turing), Commercial] +
 (Boot 3.0)
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2021.2-%28Raj%29-Release-Notes[2021.2 (Raj)] +
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2021.2-%28Raj%29-Release-Notes[2021.2 (Raj), Commercial] +
 (Boot 2.7)
-|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2021.1-(Q)-Release-Notes[2021.1 (Q), OSS EOL] +
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2021.1-(Q)-Release-Notes[2021.1 (Q), EOL] +
 (Boot 2.6)
 
 | https://github.com/spring-projects/spring-data-bom[BOM]
