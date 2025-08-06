@@ -68,7 +68,7 @@
 
 | https://github.com/spring-projects/spring-data-neo4j[Neo4j]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2Fmain&subject=main["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/main/"]
-| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2F7.5.x&subject7.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/7.5.x/"]
+| image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2F7.5.x&subject=7.5.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/7.5.x/"]
 | image:https://jenkins.spring.io/buildStatus/icon?job=spring-data-neo4j%2F7.4.x&subject=7.4.x["Job", link="https://jenkins.spring.io/view/SpringData/job/spring-data-neo4j/job/7.4.x/"]
 
 | https://github.com/spring-projects/spring-data-redis[Redis]
