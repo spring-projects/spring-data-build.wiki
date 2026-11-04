@@ -1,8 +1,10 @@
 = Project Overview
 
-[cols=5,options="header"]
+[cols=6,options="header"]
 |===
 |Project
+|link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2027.0-Release-Notes[2027.0] +
+(Boot 4.3)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2026.1-Release-Notes[2026.1] +
 (Boot 4.2)
 |link:https://github.com/spring-projects/spring-data-commons/wiki/Spring-Data-2026.0-Release-Notes[2026.0] +
@@ -15,6 +17,8 @@
 | https://github.com//spring-projects/spring-data-bom[BOM]
 | image:https://github.com/spring-projects/spring-data-bom/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-bom/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-bom/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-bom/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-bom/actions/workflows/ci.yml/badge.svg?branch=2026.1.x["CI", link="https://github.com/spring-projects/spring-data-bom/actions/workflows/ci.yml?query=branch%3A2026.1.x"] +
+image:https://github.com/spring-projects/spring-data-bom/actions/workflows/snapshots.yml/badge.svg?branch=2026.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-bom/actions/workflows/snapshots.yml?query=branch%3A2026.1.x"]
 | image:https://github.com/spring-projects/spring-data-bom/actions/workflows/ci.yml/badge.svg?branch=2026.0.x["CI", link="https://github.com/spring-projects/spring-data-bom/actions/workflows/ci.yml?query=branch%3A2026.0.x"] +
 image:https://github.com/spring-projects/spring-data-bom/actions/workflows/snapshots.yml/badge.svg?branch=2026.0.x["Snapshots", link="https://github.com/spring-projects/spring-data-bom/actions/workflows/snapshots.yml?query=branch%3A2026.0.x"]
 | image:https://github.com/spring-projects/spring-data-bom/actions/workflows/ci.yml/badge.svg?branch=2025.1.x["CI", link="https://github.com/spring-projects/spring-data-bom/actions/workflows/ci.yml?query=branch%3A2025.1.x"] +
@@ -25,6 +29,8 @@ image:https://github.com/spring-projects/spring-data-bom/actions/workflows/snaps
 | https://github.com//spring-projects/spring-data-build[Build]
 | image:https://github.com/spring-projects/spring-data-build/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-build/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-build/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-build/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-build/actions/workflows/ci.yml/badge.svg?branch=4.2.x["CI", link="https://github.com/spring-projects/spring-data-build/actions/workflows/ci.yml?query=branch%3A4.2.x"] +
+image:https://github.com/spring-projects/spring-data-build/actions/workflows/snapshots.yml/badge.svg?branch=4.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-build/actions/workflows/snapshots.yml?query=branch%3A4.2.x"]
 | image:https://github.com/spring-projects/spring-data-build/actions/workflows/ci.yml/badge.svg?branch=4.1.x["CI", link="https://github.com/spring-projects/spring-data-build/actions/workflows/ci.yml?query=branch%3A4.1.x"] +
 image:https://github.com/spring-projects/spring-data-build/actions/workflows/snapshots.yml/badge.svg?branch=4.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-build/actions/workflows/snapshots.yml?query=branch%3A4.1.x"]
 | image:https://github.com/spring-projects/spring-data-build/actions/workflows/ci.yml/badge.svg?branch=4.0.x["CI", link="https://github.com/spring-projects/spring-data-build/actions/workflows/ci.yml?query=branch%3A4.0.x"] +
@@ -35,6 +41,8 @@ image:https://github.com/spring-projects/spring-data-build/actions/workflows/sna
 | https://github.com//spring-projects/spring-data-cassandra[Cassandra]
 | image:https://github.com/spring-projects/spring-data-cassandra/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-cassandra/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-cassandra/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-cassandra/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-cassandra/actions/workflows/ci.yml/badge.svg?branch=5.2.x["CI", link="https://github.com/spring-projects/spring-data-cassandra/actions/workflows/ci.yml?query=branch%3A5.2.x"] +
+image:https://github.com/spring-projects/spring-data-cassandra/actions/workflows/snapshots.yml/badge.svg?branch=5.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-cassandra/actions/workflows/snapshots.yml?query=branch%3A5.2.x"]
 | image:https://github.com/spring-projects/spring-data-cassandra/actions/workflows/ci.yml/badge.svg?branch=5.1.x["CI", link="https://github.com/spring-projects/spring-data-cassandra/actions/workflows/ci.yml?query=branch%3A5.1.x"] +
 image:https://github.com/spring-projects/spring-data-cassandra/actions/workflows/snapshots.yml/badge.svg?branch=5.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-cassandra/actions/workflows/snapshots.yml?query=branch%3A5.1.x"]
 | image:https://github.com/spring-projects/spring-data-cassandra/actions/workflows/ci.yml/badge.svg?branch=5.0.x["CI", link="https://github.com/spring-projects/spring-data-cassandra/actions/workflows/ci.yml?query=branch%3A5.0.x"] +
@@ -45,6 +53,8 @@ image:https://github.com/spring-projects/spring-data-cassandra/actions/workflows
 | https://github.com//spring-projects/spring-data-commons[Commons]
 | image:https://github.com/spring-projects/spring-data-commons/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-commons/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-commons/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-commons/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-commons/actions/workflows/ci.yml/badge.svg?branch=4.2.x["CI", link="https://github.com/spring-projects/spring-data-commons/actions/workflows/ci.yml?query=branch%3A4.2.x"] +
+image:https://github.com/spring-projects/spring-data-commons/actions/workflows/snapshots.yml/badge.svg?branch=4.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-commons/actions/workflows/snapshots.yml?query=branch%3A4.2.x"]
 | image:https://github.com/spring-projects/spring-data-commons/actions/workflows/ci.yml/badge.svg?branch=4.1.x["CI", link="https://github.com/spring-projects/spring-data-commons/actions/workflows/ci.yml?query=branch%3A4.1.x"] +
 image:https://github.com/spring-projects/spring-data-commons/actions/workflows/snapshots.yml/badge.svg?branch=4.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-commons/actions/workflows/snapshots.yml?query=branch%3A4.1.x"]
 | image:https://github.com/spring-projects/spring-data-commons/actions/workflows/ci.yml/badge.svg?branch=4.0.x["CI", link="https://github.com/spring-projects/spring-data-commons/actions/workflows/ci.yml?query=branch%3A4.0.x"] +
@@ -55,6 +65,8 @@ image:https://github.com/spring-projects/spring-data-commons/actions/workflows/s
 | https://github.com//spring-projects/spring-data-couchbase[Couchbase]
 | image:https://github.com/spring-projects/spring-data-couchbase/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-couchbase/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-couchbase/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-couchbase/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-couchbase/actions/workflows/ci.yml/badge.svg?branch=6.2.x["CI", link="https://github.com/spring-projects/spring-data-couchbase/actions/workflows/ci.yml?query=branch%3A6.2.x"] +
+image:https://github.com/spring-projects/spring-data-couchbase/actions/workflows/snapshots.yml/badge.svg?branch=6.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-couchbase/actions/workflows/snapshots.yml?query=branch%3A6.2.x"]
 | image:https://github.com/spring-projects/spring-data-couchbase/actions/workflows/ci.yml/badge.svg?branch=6.1.x["CI", link="https://github.com/spring-projects/spring-data-couchbase/actions/workflows/ci.yml?query=branch%3A6.1.x"] +
 image:https://github.com/spring-projects/spring-data-couchbase/actions/workflows/snapshots.yml/badge.svg?branch=6.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-couchbase/actions/workflows/snapshots.yml?query=branch%3A6.1.x"]
 | image:https://github.com/spring-projects/spring-data-couchbase/actions/workflows/ci.yml/badge.svg?branch=6.0.x["CI", link="https://github.com/spring-projects/spring-data-couchbase/actions/workflows/ci.yml?query=branch%3A6.0.x"] +
@@ -65,6 +77,8 @@ image:https://github.com/spring-projects/spring-data-couchbase/actions/workflows
 | https://github.com//spring-projects/spring-data-elasticsearch[Elasticsearch]
 | image:https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/ci.yml/badge.svg?branch=6.2.x["CI", link="https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/ci.yml?query=branch%3A6.2.x"] +
+image:https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/snapshots.yml/badge.svg?branch=6.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/snapshots.yml?query=branch%3A6.2.x"]
 | image:https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/ci.yml/badge.svg?branch=6.1.x["CI", link="https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/ci.yml?query=branch%3A6.1.x"] +
 image:https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/snapshots.yml/badge.svg?branch=6.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/snapshots.yml?query=branch%3A6.1.x"]
 | image:https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/ci.yml/badge.svg?branch=6.0.x["CI", link="https://github.com/spring-projects/spring-data-elasticsearch/actions/workflows/ci.yml?query=branch%3A6.0.x"] +
@@ -75,6 +89,8 @@ image:https://github.com/spring-projects/spring-data-elasticsearch/actions/workf
 | https://github.com//spring-projects/spring-data-jpa[JPA]
 | image:https://github.com/spring-projects/spring-data-jpa/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-jpa/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-jpa/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-jpa/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-jpa/actions/workflows/ci.yml/badge.svg?branch=4.2.x["CI", link="https://github.com/spring-projects/spring-data-jpa/actions/workflows/ci.yml?query=branch%3A4.2.x"] +
+image:https://github.com/spring-projects/spring-data-jpa/actions/workflows/snapshots.yml/badge.svg?branch=4.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-jpa/actions/workflows/snapshots.yml?query=branch%3A4.2.x"]
 | image:https://github.com/spring-projects/spring-data-jpa/actions/workflows/ci.yml/badge.svg?branch=4.1.x["CI", link="https://github.com/spring-projects/spring-data-jpa/actions/workflows/ci.yml?query=branch%3A4.1.x"] +
 image:https://github.com/spring-projects/spring-data-jpa/actions/workflows/snapshots.yml/badge.svg?branch=4.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-jpa/actions/workflows/snapshots.yml?query=branch%3A4.1.x"]
 | image:https://github.com/spring-projects/spring-data-jpa/actions/workflows/ci.yml/badge.svg?branch=4.0.x["CI", link="https://github.com/spring-projects/spring-data-jpa/actions/workflows/ci.yml?query=branch%3A4.0.x"] +
@@ -85,6 +101,8 @@ image:https://github.com/spring-projects/spring-data-jpa/actions/workflows/snaps
 | https://github.com//spring-projects/spring-data-keyvalue[KeyValue]
 | image:https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/ci.yml/badge.svg?branch=4.2.x["CI", link="https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/ci.yml?query=branch%3A4.2.x"] +
+image:https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/snapshots.yml/badge.svg?branch=4.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/snapshots.yml?query=branch%3A4.2.x"]
 | image:https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/ci.yml/badge.svg?branch=4.1.x["CI", link="https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/ci.yml?query=branch%3A4.1.x"] +
 image:https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/snapshots.yml/badge.svg?branch=4.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/snapshots.yml?query=branch%3A4.1.x"]
 | image:https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/ci.yml/badge.svg?branch=4.0.x["CI", link="https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/ci.yml?query=branch%3A4.0.x"] +
@@ -95,6 +113,8 @@ image:https://github.com/spring-projects/spring-data-keyvalue/actions/workflows/
 | https://github.com//spring-projects/spring-data-ldap[LDAP]
 | image:https://github.com/spring-projects/spring-data-ldap/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-ldap/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-ldap/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-ldap/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-ldap/actions/workflows/ci.yml/badge.svg?branch=4.2.x["CI", link="https://github.com/spring-projects/spring-data-ldap/actions/workflows/ci.yml?query=branch%3A4.2.x"] +
+image:https://github.com/spring-projects/spring-data-ldap/actions/workflows/snapshots.yml/badge.svg?branch=4.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-ldap/actions/workflows/snapshots.yml?query=branch%3A4.2.x"]
 | image:https://github.com/spring-projects/spring-data-ldap/actions/workflows/ci.yml/badge.svg?branch=4.1.x["CI", link="https://github.com/spring-projects/spring-data-ldap/actions/workflows/ci.yml?query=branch%3A4.1.x"] +
 image:https://github.com/spring-projects/spring-data-ldap/actions/workflows/snapshots.yml/badge.svg?branch=4.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-ldap/actions/workflows/snapshots.yml?query=branch%3A4.1.x"]
 | image:https://github.com/spring-projects/spring-data-ldap/actions/workflows/ci.yml/badge.svg?branch=4.0.x["CI", link="https://github.com/spring-projects/spring-data-ldap/actions/workflows/ci.yml?query=branch%3A4.0.x"] +
@@ -105,6 +125,8 @@ image:https://github.com/spring-projects/spring-data-ldap/actions/workflows/snap
 | https://github.com//spring-projects/spring-data-mongodb[MongoDB]
 | image:https://github.com/spring-projects/spring-data-mongodb/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-mongodb/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-mongodb/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-mongodb/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-mongodb/actions/workflows/ci.yml/badge.svg?branch=5.2.x["CI", link="https://github.com/spring-projects/spring-data-mongodb/actions/workflows/ci.yml?query=branch%3A5.2.x"] +
+image:https://github.com/spring-projects/spring-data-mongodb/actions/workflows/snapshots.yml/badge.svg?branch=5.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-mongodb/actions/workflows/snapshots.yml?query=branch%3A5.2.x"]
 | image:https://github.com/spring-projects/spring-data-mongodb/actions/workflows/ci.yml/badge.svg?branch=5.1.x["CI", link="https://github.com/spring-projects/spring-data-mongodb/actions/workflows/ci.yml?query=branch%3A5.1.x"] +
 image:https://github.com/spring-projects/spring-data-mongodb/actions/workflows/snapshots.yml/badge.svg?branch=5.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-mongodb/actions/workflows/snapshots.yml?query=branch%3A5.1.x"]
 | image:https://github.com/spring-projects/spring-data-mongodb/actions/workflows/ci.yml/badge.svg?branch=5.0.x["CI", link="https://github.com/spring-projects/spring-data-mongodb/actions/workflows/ci.yml?query=branch%3A5.0.x"] +
@@ -115,6 +137,8 @@ image:https://github.com/spring-projects/spring-data-mongodb/actions/workflows/s
 | https://github.com//spring-projects/spring-data-neo4j[Neo4j]
 | image:https://github.com/spring-projects/spring-data-neo4j/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-neo4j/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-neo4j/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-neo4j/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-neo4j/actions/workflows/ci.yml/badge.svg?branch=8.2.x["CI", link="https://github.com/spring-projects/spring-data-neo4j/actions/workflows/ci.yml?query=branch%3A8.2.x"] +
+image:https://github.com/spring-projects/spring-data-neo4j/actions/workflows/snapshots.yml/badge.svg?branch=8.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-neo4j/actions/workflows/snapshots.yml?query=branch%3A8.2.x"]
 | image:https://github.com/spring-projects/spring-data-neo4j/actions/workflows/ci.yml/badge.svg?branch=8.1.x["CI", link="https://github.com/spring-projects/spring-data-neo4j/actions/workflows/ci.yml?query=branch%3A8.1.x"] +
 image:https://github.com/spring-projects/spring-data-neo4j/actions/workflows/snapshots.yml/badge.svg?branch=8.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-neo4j/actions/workflows/snapshots.yml?query=branch%3A8.1.x"]
 | image:https://github.com/spring-projects/spring-data-neo4j/actions/workflows/ci.yml/badge.svg?branch=8.0.x["CI", link="https://github.com/spring-projects/spring-data-neo4j/actions/workflows/ci.yml?query=branch%3A8.0.x"] +
@@ -125,6 +149,8 @@ image:https://github.com/spring-projects/spring-data-neo4j/actions/workflows/sna
 | https://github.com//spring-projects/spring-data-redis[Redis]
 | image:https://github.com/spring-projects/spring-data-redis/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-redis/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-redis/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-redis/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-redis/actions/workflows/ci.yml/badge.svg?branch=4.2.x["CI", link="https://github.com/spring-projects/spring-data-redis/actions/workflows/ci.yml?query=branch%3A4.2.x"] +
+image:https://github.com/spring-projects/spring-data-redis/actions/workflows/snapshots.yml/badge.svg?branch=4.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-redis/actions/workflows/snapshots.yml?query=branch%3A4.2.x"]
 | image:https://github.com/spring-projects/spring-data-redis/actions/workflows/ci.yml/badge.svg?branch=4.1.x["CI", link="https://github.com/spring-projects/spring-data-redis/actions/workflows/ci.yml?query=branch%3A4.1.x"] +
 image:https://github.com/spring-projects/spring-data-redis/actions/workflows/snapshots.yml/badge.svg?branch=4.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-redis/actions/workflows/snapshots.yml?query=branch%3A4.1.x"]
 | image:https://github.com/spring-projects/spring-data-redis/actions/workflows/ci.yml/badge.svg?branch=4.0.x["CI", link="https://github.com/spring-projects/spring-data-redis/actions/workflows/ci.yml?query=branch%3A4.0.x"] +
@@ -135,6 +161,8 @@ image:https://github.com/spring-projects/spring-data-redis/actions/workflows/sna
 | https://github.com//spring-projects/spring-data-relational[Relational]
 | image:https://github.com/spring-projects/spring-data-relational/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-relational/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-relational/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-relational/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-relational/actions/workflows/ci.yml/badge.svg?branch=4.2.x["CI", link="https://github.com/spring-projects/spring-data-relational/actions/workflows/ci.yml?query=branch%3A4.2.x"] +
+image:https://github.com/spring-projects/spring-data-relational/actions/workflows/snapshots.yml/badge.svg?branch=4.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-relational/actions/workflows/snapshots.yml?query=branch%3A4.2.x"]
 | image:https://github.com/spring-projects/spring-data-relational/actions/workflows/ci.yml/badge.svg?branch=4.1.x["CI", link="https://github.com/spring-projects/spring-data-relational/actions/workflows/ci.yml?query=branch%3A4.1.x"] +
 image:https://github.com/spring-projects/spring-data-relational/actions/workflows/snapshots.yml/badge.svg?branch=4.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-relational/actions/workflows/snapshots.yml?query=branch%3A4.1.x"]
 | image:https://github.com/spring-projects/spring-data-relational/actions/workflows/ci.yml/badge.svg?branch=4.0.x["CI", link="https://github.com/spring-projects/spring-data-relational/actions/workflows/ci.yml?query=branch%3A4.0.x"] +
@@ -145,6 +173,8 @@ image:https://github.com/spring-projects/spring-data-relational/actions/workflow
 | https://github.com//spring-projects/spring-data-rest[REST]
 | image:https://github.com/spring-projects/spring-data-rest/actions/workflows/ci.yml/badge.svg?branch=main["CI", link="https://github.com/spring-projects/spring-data-rest/actions/workflows/ci.yml?query=branch%3Amain"] +
 image:https://github.com/spring-projects/spring-data-rest/actions/workflows/snapshots.yml/badge.svg?branch=main["Snapshots", link="https://github.com/spring-projects/spring-data-rest/actions/workflows/snapshots.yml?query=branch%3Amain"]
+| image:https://github.com/spring-projects/spring-data-rest/actions/workflows/ci.yml/badge.svg?branch=5.2.x["CI", link="https://github.com/spring-projects/spring-data-rest/actions/workflows/ci.yml?query=branch%3A5.2.x"] +
+image:https://github.com/spring-projects/spring-data-rest/actions/workflows/snapshots.yml/badge.svg?branch=5.2.x["Snapshots", link="https://github.com/spring-projects/spring-data-rest/actions/workflows/snapshots.yml?query=branch%3A5.2.x"]
 | image:https://github.com/spring-projects/spring-data-rest/actions/workflows/ci.yml/badge.svg?branch=5.1.x["CI", link="https://github.com/spring-projects/spring-data-rest/actions/workflows/ci.yml?query=branch%3A5.1.x"] +
 image:https://github.com/spring-projects/spring-data-rest/actions/workflows/snapshots.yml/badge.svg?branch=5.1.x["Snapshots", link="https://github.com/spring-projects/spring-data-rest/actions/workflows/snapshots.yml?query=branch%3A5.1.x"]
 | image:https://github.com/spring-projects/spring-data-rest/actions/workflows/ci.yml/badge.svg?branch=5.0.x["CI", link="https://github.com/spring-projects/spring-data-rest/actions/workflows/ci.yml?query=branch%3A5.0.x"] +
